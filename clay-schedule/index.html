@@ -135,27 +135,11 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <script id="jquery-migrate-js" src="../wp-includes/js/jquery/jquery-migrate.min.js"></script>
 <script id="font-awesome-4-shim-js" src="../wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js"></script>
 <script id="she-header-js" src="../wp-content/plugins/sticky-header-effects-for-elementor/assets/js/she-header.js"></script>
-<script id="facebook-signal-js-extra">
-var facebookSignalConfig = {"cookieName":"wc_facebook_signals_state","ajaxUrl":"https://composeyourcareer.org/wp-admin/admin-ajax.php","signalsAction":"fbpix_set_pixel_signals","signalsNonce":"b64753d43e"};
-//# sourceURL=facebook-signal-js-extra
-</script>
-<script id="facebook-signal-js" src="../wp-content/plugins/official-facebook-pixel/js/facebook_signal.js"></script>
 <meta name="generator" content="WordPress 7.2" />
 <link rel="canonical" href="index.html" />
 <meta name="generator" content="Elementor 4.4.3; features: additional_custom_breakpoints; settings: css_print_method-internal, google_font-enabled, font_display-auto">
 
-<!-- Meta Pixel Code -->
-<script type='text/javascript'>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-document,'script','https://connect.facebook.net/en_US/fbevents.js');
-</script>
-<!-- End Meta Pixel Code -->
-<script type='text/javascript'>FacebookSignal.init({"held":false,"ajaxUrl":"https:\/\/composeyourcareer.org\/wp-admin\/admin-ajax.php","releaseAction":"fbpix_release_signals","pixelId":"283747569891931","attribution":{},"capig":"1"});FacebookSignal.initPixel("283747569891931",{},{"agent":"wordpress_0-7.2-5.2.2","includeCapiIntegration":true});</script><script type='text/javascript'>
-    fbq('track', 'PageView', []);
-  </script>			<style>
+<style>
 				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
 				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
 					background-image: none !important;
@@ -180,13 +164,6 @@ document,'script','https://connect.facebook.net/en_US/fbevents.js');
 </head>
 <body class="wp-singular page-template page-template-elementor_header_footer page page-id-527 wp-theme-hello-elementor elementor-default elementor-template-full-width elementor-kit-5 elementor-page elementor-page-527">
 
-
-<!-- Meta Pixel Code -->
-<noscript>
-<img height="1" width="1" style="display:none" alt="fbpx"
-src="https://www.facebook.com/tr?id=283747569891931&ev=PageView&noscript=1" />
-</noscript>
-<!-- End Meta Pixel Code -->
 
 <a class="skip-link screen-reader-text" href="index.html#content">
 	Skip to content</a>
@@ -320,60 +297,6 @@ src="https://www.facebook.com/tr?id=283747569891931&ev=PageView&noscript=1" />
 							</div>
 				</div>
 		
-        <!-- Meta Pixel Event Code -->
-        <script type='text/javascript'>
-        (function () {
-            function runPixelCode( response ) {
-                if ( ! response || ! response.data || ! response.data.fb_pxl_code ) {
-                    return;
-                }
-
-                try {
-                    new Function( response.data.fb_pxl_code )();
-                } catch ( e ) {
-                    console && console.warn
-                        && console.warn( 'Meta Pixel response parsing failed. Please check if your pixel is connected.', e );
-                }
-            }
-
-            var radio = window.nfRadio
-                || ( window.Backbone && window.Backbone.Radio );
-            if ( radio && radio.channel ) {
-                radio.channel( 'forms' ).on( 'submit:response', runPixelCode );
-            }
-
-            if ( window.jQuery ) {
-                window.jQuery( document ).on(
-                    'nfFormSubmitResponse',
-                    function ( event, data ) {
-                        if ( data && data.response ) {
-                            runPixelCode( data.response );
-                        }
-                    }
-                );
-            }
-        })();
-        </script>
-        <!-- End Meta Pixel Event Code -->
-                <!-- Meta Pixel Event Code -->
-        <script type='text/javascript'>
-        (function ( $ ) {
-            if ( ! $ || typeof document === 'undefined' ) {
-                return;
-            }
-            // WPForms triggers this jQuery event and passes the AJAX response object.
-            $( document ).on( 'wpformsAjaxSubmitSuccess', function ( event, data ) {
-                if ( data && data.data && data.data.fb_pxl_code ) {
-                    try {
-                        new Function( data.data.fb_pxl_code )();
-                    } catch ( e ) {
-                        console && console.warn && console.warn( 'Meta Pixel eval failed', e );
-                    }
-                }
-            } );
-        })( window.jQuery );
-        </script>
-        <!-- End Meta Pixel Event Code -->
         <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hello-elementor/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
@@ -403,16 +326,7 @@ src="https://www.facebook.com/tr?id=283747569891931&ev=PageView&noscript=1" />
 		</section>
 							</div>
 				</div>
-		    <!-- Meta Pixel Event Code -->
-    <script type='text/javascript'>
-        document.addEventListener( 'wpcf7mailsent', function( event ) {
-        if( "fb_pxl_code" in event.detail.apiResponse){
-            eval(event.detail.apiResponse.fb_pxl_code);
-        }
-        }, false );
-    </script>
-    <!-- End Meta Pixel Event Code -->
-        <div id="fb-pxl-ajax-code"></div>			<script>
+		    <div id="fb-pxl-ajax-code"></div>			<script>
 				( () => {
 					const lazyloadRunObserver = () => {
 						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
